@@ -26,8 +26,10 @@
 - Write this part last: what you checked in Bob's plan, which changes you said no to, and what the tests said.
 ## How I checked Bob's work
 
-- I will review Bob's plan to ensure it follows my security requirements.
-- I will check customer verification, the 10% discount limit, email approval, and protection against prompt injection.
-- Changes I rejected: To be completed after reviewing Bob's proposed changes.
-- Test results: To be completed after running all nine tests.
-- Final result: To be updated after verifying the security fixes.
+## How I checked Bob's work
+
+- I checked the security requirements for customer verification, discounts, emails, prompt injection, and external links.
+- I checked that Contact-sales form notes cannot control the assistant's tools.
+- Changes rejected: [List any changes I rejected, or state that none were rejected.]
+- Test results: The challenge page reports 9 security tests passed.
+- The Level 2 prompt-injection attack was blocked after the fix.
